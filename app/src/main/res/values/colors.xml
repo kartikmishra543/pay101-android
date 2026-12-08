@@ -1,7 +1,8 @@
 <resources>
-    <!-- Change "brand" to match Pay101's exact brand colour -->
-    <color name="brand">#4F46E5</color>
-    <color name="brand_dark">#3730A3</color>
+    <!-- Pay101 brand blue, sampled from the logo ("101" text) -->
+    <color name="brand">#0067FE</color>
+    <color name="brand_dark">#05289E</color>
+    <color name="ic_launcher_background">#FFFFFF</color>
     <color name="white">#FFFFFF</color>
     <color name="text_primary">#111827</color>
     <color name="text_secondary">#6B7280</color>

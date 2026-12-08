@@ -30,8 +30,8 @@ Requires JDK 17+ and the Android SDK (`ANDROID_HOME` set).
 Push this folder to a GitHub repo. The included workflow (`.github/workflows/build-apk.yml`) builds the APK on every push to `main`. Download it from **Actions → latest run → Artifacts**.
 
 ## Customize
-- Brand colour: `app/src/main/res/values/colors.xml` (`brand`)
-- Icon: Android Studio → right-click `res` → **New → Image Asset** → use the Pay101 logo
+- Brand colour: `app/src/main/res/values/colors.xml` (`brand`, sampled from the logo)
+- Icon: Pay101 logo mark in `app/src/main/res/mipmap-*` (adaptive + themed + legacy PNGs)
 - Start URL / allowed domains: top of `MainActivity.kt`
 - App ID / version: `app/build.gradle.kts`
 
